@@ -9,15 +9,3 @@ public class Animal {
         return "";
     }
 }
-
-class Bird extends Animal {
-    public String make_sound(){
-        return "chiririk";
-    }
-}
-
-class Mammal extends Animal {
-    public String make_sound(){
-        return "wrafff";
-    }
-}
